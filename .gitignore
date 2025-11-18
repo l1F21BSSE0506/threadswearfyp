@@ -1,0 +1,28 @@
+# Node modules
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Builds
+client/dist/
+client/dist-ssr/
+server/dist/
+
+# Environment files
+.env
+client/.env
+server/.env
+*.local
+
+# Logs
+logs/
+*.log
+
+# Uploads and generated
+server/uploads/
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
